@@ -1,0 +1,28 @@
+# Environment - 不上传
+.env
+*.env
+
+# 日志 - 不上传
+live_trades*.log
+*.log
+
+# 状态文件 - 含余额/持仓等敏感数据
+state/trade_state.json
+state/*.json
+
+# Pycache
+__pycache__/
+*.pyc
+*.pyo
+
+# 临时文件
+*.tmp
+*.bak
+.DS_Store
+
+# 报告（可能含余额）
+backtest_reports/
+daily_reports/
+paper_report.json
+paper_report.md
+paper_market_snapshot.json

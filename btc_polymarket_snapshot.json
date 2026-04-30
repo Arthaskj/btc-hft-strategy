@@ -1,0 +1,52 @@
+[
+  {
+    "market_id": "2023737",
+    "question": "Bitcoin Up or Down on April 21?",
+    "slug": "bitcoin-up-or-down-on-april-21-2026",
+    "end_date": "2026-04-21T16:00:00Z",
+    "up_token_id": "62972170142558033652560290765558335835622641212916058921517773100969409379935",
+    "down_token_id": "33079713415390964319492771039491404155897285990436441393527598475952915642677",
+    "up_price": 0.755,
+    "down_price": 0.245,
+    "spread": 0.51,
+    "liquidity": 21870.6383,
+    "volume_24h": 233934.27920699987,
+    "market_url": "https://polymarket.com/event/bitcoin-up-or-down-on-april-21-2026",
+    "clob_up_bid": 0.01,
+    "clob_up_ask": 0.99,
+    "clob_down_bid": 0.01,
+    "clob_down_ask": 0.99,
+    "price_history": [
+      [
+        "2026-04-21 23:50:12",
+        0.5,
+        0.5
+      ]
+    ]
+  },
+  {
+    "market_id": "2023033",
+    "question": "Bitcoin Up or Down - April 21, 10AM ET",
+    "slug": "bitcoin-up-or-down-april-21-2026-10am-et",
+    "end_date": "2026-04-21T15:00:00Z",
+    "up_token_id": "68922120876235283547253194250973825009330387531904798222186989664067202495766",
+    "down_token_id": "99096828573915895083604390017559309419291655577016077149072290414359922204436",
+    "up_price": 0.0005,
+    "down_price": 0.9995,
+    "spread": 0.9990000000000001,
+    "liquidity": 345041.39476,
+    "volume_24h": 213211.8466780001,
+    "market_url": "https://polymarket.com/event/bitcoin-up-or-down-april-21-2026-10am-et",
+    "clob_up_bid": 0.0,
+    "clob_up_ask": 0.0,
+    "clob_down_bid": 0.0,
+    "clob_down_ask": 0.0,
+    "price_history": [
+      [
+        "2026-04-21 23:50:12",
+        0.0005,
+        0.9995
+      ]
+    ]
+  }
+]
